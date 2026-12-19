@@ -1,0 +1,9 @@
+{
+  "name": "todo-api",
+  "version": "1.0.0",
+  "description": "Todo List REST API with CRUD endpoints stored in an array",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "license": "ISC",
+  "dependencies": { "express": "^4.19.2" }
+}
